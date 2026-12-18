@@ -272,13 +272,13 @@ The app is ready for your first real hosts.
 
 ### The three portals
 
-| Portal | Who | Bottom menu (phones) or side menu (tablets and computers) |
+| Portal | Who | Menu |
 |---|---|---|
-| Customer | People who rent and book | **Explore**, **Bookings**, **Saved**, **Inbox**, **Account** |
-| Host | People and businesses who list | **Today**, **Listings**, **Bookings**, **Inbox**, **Account** |
-| Master Admin | You and your team | **Overview**, **Users**, **Approvals**, **Admin team**, **Listings**, **Reviews**, **Bookings**, **Support desk**, **Disputes**, **Payments**, **Host payouts**, **Ovrino earnings**, **Platform settings**, **Audit log** (each role sees only its own sections) |
+| Customer | People who rent and book | Bottom bar: **Explore**, **Bookings**, **Saved**, **Inbox**, **Account** |
+| Host | People and businesses who list | Bottom bar: **Today**, **Listings**, **Bookings**, **Inbox**, **Account** |
+| Master Admin | You and your team | Side menu (a drawer on phones): **Overview**, **Users**, **Approvals**, **Admin team**, **Listings**, **Reviews**, **Bookings**, **Support desk**, **Disputes**, **Payments**, **Host payouts**, **Ovrino earnings**, **Platform settings**, **Audit log** (each role sees only its own sections) |
 
-Customers and hosts choose their role once, at sign-up. The console is reached from the sign-in screen with the **Master Admin** button.
+Customers and hosts choose their role once, at sign-up. Every screen fits phones, tablets and computers. The console is reached from the sign-in screen with the **Master Admin** button.
 
 ### Signing up and verification
 

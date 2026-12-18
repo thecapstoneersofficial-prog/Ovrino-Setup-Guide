@@ -1,8 +1,8 @@
 SHA-256 checksums for the Ovrino Full App buyer package
 Check a file: Windows  certutil -hashfile <file> SHA256   |   macOS/Linux  shasum -a 256 <file>
 
-64bf2e53d065f8c8ab7398160160a9799469db295b3b1a22235851597ccf6380  Ovrino_Full_App_Setup_Guide.pdf
-588ba30eafa96a5592f8650a8be06c7f9b3b1fc0e8f6a8c7580beb81d70a0791  README.md
+b35c828c0a0204be9777edbdcef193fd8464050939f98e0180dc277faaae856e  Ovrino_Full_App_Setup_Guide.pdf
+ce6376fa0b4edc9bc79a62541f87f4fa134eeba25519471a4c6f464ddec0ead4  README.md
 802448c9a5a6acc636f78abc896450874c710d4bcb7953add536a2a981938d43  sql/1_schema.sql
 d918f635c6173364033b7662febcd176bdd08bf406769773b1108cc03499d06d  sql/2_seed_settings.sql
 16714ac78b21fb9b1de75e86d414851c897442694077609425dd07c1e8e4b429  sql/3_bootstrap_admin.sql
