@@ -1,0 +1,42 @@
+# Ovrino Full App: settings for deploying the Edge Functions with the Supabase CLI.
+# Deploy all functions (run in the BUYER_PACKAGE folder, see the setup guide, step 5):
+#   npx supabase functions deploy --project-ref YOUR_PROJECT_REF --use-api --no-verify-jwt
+#
+# verify_jwt = false is intentional: every function checks the signed-in user
+# itself with Supabase Auth. payments-webhook checks the payment provider's
+# signature instead, and payments-return is a public page the provider sends
+# customers back to after paying.
+project_id = "ovrino"
+
+[functions.payments-initiate]
+verify_jwt = false
+
+[functions.payments-webhook]
+verify_jwt = false
+
+[functions.payments-status]
+verify_jwt = false
+
+[functions.payments-cancel]
+verify_jwt = false
+
+[functions.payments-return]
+verify_jwt = false
+
+[functions.payments-config-check]
+verify_jwt = false
+
+[functions.bookings-transition]
+verify_jwt = false
+
+[functions.payout-account-upsert]
+verify_jwt = false
+
+[functions.account-delete]
+verify_jwt = false
+
+[functions.platform-withdraw]
+verify_jwt = false
+
+[functions.team-invite]
+verify_jwt = false
